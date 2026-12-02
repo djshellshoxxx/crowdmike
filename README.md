@@ -1,5 +1,11 @@
 # CrowdMike
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 CrowdMike is a JUCE-based live crowd reinforcement, transformation, recording, and playback system for performers, DJs, venues, broadcast, and live production.
 
 The product accepts multiple audience microphones and other audio inputs, delays and processes them, mixes them into one or more crowd buses, and routes those buses to multiple outputs. The goal is to make audience ambience controllable, larger, wider, more energetic, and recordable without forcing an operator to build a complicated DAW session.
